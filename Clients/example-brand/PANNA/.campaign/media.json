@@ -1,0 +1,34 @@
+{
+  "campaign_name": "Premium Coffee - Bangkok",
+  "objective": "CONVERSIONS",
+  "daily_budget": 500,
+  "total_budget": 7000,
+  "duration": "2026-06-01 to 2026-06-29",
+  "audience": {
+    "age_min": 25,
+    "age_max": 40,
+    "location": "Bangkok",
+    "interests": ["Coffee", "Wellness", "Work-life balance"]
+  },
+  "ad_variants": [
+    {
+      "name": "Video - Problem Hook",
+      "headline": "เครียดจากงาน? พัก 15 นาทีกับกาแฟที่คั่วสดทุกวัน",
+      "copy": "PANNA Coffee คั่วสดทุกเม็ด ส่งตรงถึงโต๊ะทำงานคุณ",
+      "cta": "Shop Now",
+      "predicted_ctr": "ประมาณการ 4-5% (อ้างอิงจาก benchmark วิดีโอ food/beverage) — ยังไม่ใช่ตัวเลขจริง",
+      "test_hypothesis": "Hook แบบ pain point จะดึงดูดกลุ่มออฟฟิศเครียดได้ดีกว่า hook แบบขายของตรงๆ"
+    },
+    {
+      "name": "Carousel - Craftsmanship",
+      "headline": "กาแฟพรีเมียม คั่วเองทุกขั้นตอน",
+      "copy": "ดูเบื้องหลังการคัดเมล็ด คั่ว และแพ็คสดใหม่ทุกออเดอร์",
+      "cta": "Learn More",
+      "predicted_ctr": "ประมาณการ 1.5-2% (carousel มักต่ำกว่าวิดีโอ)",
+      "test_hypothesis": "กลุ่มที่ใส่ใจคุณภาพจะสนใจรายละเอียดกระบวนการผลิต"
+    }
+  ],
+  "status": "ready",
+  "mode": "manual",
+  "facebook_campaign_id": null
+}

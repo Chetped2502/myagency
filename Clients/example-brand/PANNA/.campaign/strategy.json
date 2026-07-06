@@ -1,0 +1,21 @@
+{
+  "campaign_name": "Premium Coffee for Bangkok Professionals",
+  "target_audience": {
+    "demographic": "อายุ 25-40, กรุงเทพฯ, รายได้ปานกลาง-สูง, ทำงานออฟฟิศ",
+    "psychographic": "รักคุณภาพ ให้ความสำคัญกับ self-care เล็กๆ ระหว่างวันทำงาน",
+    "pain_points": [
+      "เครียดจากงานออฟฟิศ ไม่มีเวลาพักจริงๆ",
+      "กาแฟร้านทั่วไปไม่ได้คุณภาพคุ้มราคา",
+      "อยากได้ของพรีเมียมที่สั่งง่าย ไม่ต้องออกจากที่ทำงาน"
+    ]
+  },
+  "big_idea": "Coffee isn't caffeine—it's a 15-minute escape from desk stress",
+  "kpis": {
+    "goal": "100 sales/เดือน ที่ 2,000 THB/ออเดอร์",
+    "roas": ">=3x",
+    "cpc": "<150 THB"
+  },
+  "content_pillars": ["Quality/Craftsmanship", "Lifestyle", "Community"],
+  "status": "approved",
+  "approved_at": "2026-06-01"
+}

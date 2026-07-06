@@ -1,0 +1,17 @@
+{
+  "campaign_name": "",
+  "target_audience": {
+    "demographic": "",
+    "psychographic": "",
+    "pain_points": []
+  },
+  "big_idea": "",
+  "kpis": {
+    "goal": "",
+    "roas": "",
+    "cpc": ""
+  },
+  "content_pillars": [],
+  "status": "draft",
+  "approved_at": null
+}

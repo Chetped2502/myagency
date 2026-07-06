@@ -1,0 +1,40 @@
+{
+  "campaign_id": "panna_coffee_2026_06",
+  "date_generated": "2026-06-15",
+  "metrics": {
+    "spend": 1000,
+    "impressions": 45000,
+    "clicks": 900,
+    "ctr": 2.0,
+    "cpc": 1.11,
+    "conversions": 25,
+    "revenue": 50000,
+    "roas": 5.0,
+    "net_profit": 40000
+  },
+  "insights": [
+    "วิดีโอได้ CTR 5.2% เทียบภาพนิ่งที่ 1.8% — ลดต้นทุนต่อ conversion ได้ชัดเจน",
+    "กลุ่มอายุ 28-35 ให้ ROAS 6.8x สูงกว่ากลุ่มอื่นในแคมเปญ",
+    "วันศุกร์ performance ดีกว่าวันธรรมดาเฉลี่ย 2 เท่า"
+  ],
+  "recommendations": [
+    {
+      "action": "Scale งบ video content เป็น 75% ของ budget รวม",
+      "impact": "+35% profit (ประมาณการ)",
+      "timeline": "สัปดาห์ที่ 3",
+      "reasoning": "วิดีโอให้ CTR สูงกว่าภาพนิ่งต่อเนื่อง 2 สัปดาห์ติด"
+    },
+    {
+      "action": "โฟกัสงบช่วง ศุกร์-อาทิตย์",
+      "impact": "+20% profit (ประมาณการ)",
+      "timeline": "สัปดาห์ที่ 3",
+      "reasoning": "ข้อมูล 2 สัปดาห์แสดง performance peak ในช่วงนี้ชัดเจน"
+    },
+    {
+      "action": "ทดสอบขยายกลุ่มอายุ 20-24 ด้วยงบ 10%",
+      "impact": "+15% profit (ประมาณการ, ยังไม่ยืนยัน)",
+      "timeline": "สัปดาห์ที่ 4",
+      "reasoning": "กลุ่ม 28-35 ให้ผลดีมาก อาจมีกลุ่มใกล้เคียงที่ยังไม่ถูกทดสอบ"
+    }
+  ]
+}
