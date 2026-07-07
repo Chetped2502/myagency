@@ -1,0 +1,26 @@
+{
+  "campaign_id": "อายิโนะโมะโต๊ะ - รสชาติที่แม่ครัวไทยไว้ใจ",
+  "date_generated": "2026-07-06",
+  "is_mock_data": true,
+  "metrics": {
+    "spend": 4200,
+    "impressions": 280000,
+    "clicks": 4420,
+    "ctr": 1.58,
+    "cpc": 0.95,
+    "conversions": 139,
+    "revenue": 16680,
+    "roas": 3.97,
+    "net_profit": 5808
+  },
+  "insights": [
+    "Video แนวโนสตัลเจียได้ CTR 2.4% สูงกว่า angle Trust/Safety (0.9%) เกือบ 3 เท่า และ cost-per-conversion ถูกกว่าเกือบครึ่ง",
+    "Variant Trust/Safety ดึง conversion rate ต่ำสุด (1.5%) เป็นตัวถ่วง ROAS รวม แต่มีคุณค่าด้าน brand trust ระยะยาว",
+    "CPC ต่ำมาก (0.95 บาท) เพราะสินค้ามวลชนราคาถูก แต่ conversion rate เฉลี่ย ~3% แปลว่าคอขวดอยู่หลังคลิก ไม่ใช่การดึงคนคลิก"
+  ],
+  "recommendations": [
+    { "action": "เพิ่มงบ variant นอสตัลเจียเป็น 60% ของงบรวม", "estimated_impact": "+20-25% profit", "timeline": "สัปดาห์ถัดไป", "reasoning": "cost-per-conversion ต่ำสุดในกลุ่ม" },
+    { "action": "รีเทส creative ของ angle Trust/Safety ด้วยตราสัญลักษณ์ อย. ที่เด่นขึ้น แทนการ pause ทันที", "estimated_impact": "ป้องกันการเสีย brand trust ระยะยาว (วัดเป็นเงินตรงไม่ได้)", "timeline": "2 สัปดาห์", "reasoning": "angle นี้ยังมีบทบาทคลายกังวลลูกค้ากลุ่มระวังสุขภาพ" },
+    { "action": "ทดสอบขยายกลุ่มอายุ 22-27 ปี ด้วย 10% ของงบ", "estimated_impact": "+10-15% reach", "timeline": "สัปดาห์ถัดไป", "reasoning": "ขยายฐานลูกค้าโดยไม่กระทบงบหลัก" }
+  ]
+}

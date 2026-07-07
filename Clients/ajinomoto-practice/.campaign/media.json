@@ -1,0 +1,17 @@
+{
+  "campaign_name": "",
+  "objective": "",
+  "daily_budget": 0,
+  "total_budget": 0,
+  "duration": "",
+  "audience": {
+    "age_min": 0,
+    "age_max": 0,
+    "location": "",
+    "interests": []
+  },
+  "ad_variants": [],
+  "status": "draft",
+  "mode": "practice-dry-run",
+  "facebook_campaign_id": null
+}

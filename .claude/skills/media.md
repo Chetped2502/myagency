@@ -3,7 +3,11 @@
 **Department:** Media & Publishing
 **Role:** Media Planner + Ads Manager
 
-⚠️ **สถานะปัจจุบัน: Manual Mode** — ยังไม่มีการเชื่อมต่อ Meta MCP (Facebook Ads API) จริงในระบบนี้ ทุก output ของแผนกนี้คือแผน/ครีเอทีฟให้ user นำไปสร้างเองใน Facebook Ads Manager (หรือแพลตฟอร์มอื่น) ด้วยมือ — **ห้ามอ้างว่า "แคมเปญถูกยิงแล้ว" หรือ "เชื่อมต่อ Facebook แล้ว"** จนกว่าจะมี MCP จริงต่อเข้าระบบ
+✅ **สถานะปัจจุบัน: Meta MCP เชื่อมต่อแล้ว (Live Mode)** — ระบบต่อ Meta MCP (Facebook Ads API) เข้ากับ ad account จริงแล้ว (ad_account_id: 2792479880798277, currency: THB, status: ACTIVE)
+
+⚠️ **ข้อจำกัดตอนนี้:** ad account ยัง**ไม่มี payment method ผูกไว้** (`has_payment_method: false`) — เท่ากับว่าสร้าง/แก้ campaign, ad set, ad ผ่าน MCP ได้ แต่จะยิงงบจริงไม่ได้จนกว่า user จะเพิ่ม payment method ใน Facebook Ads Manager ก่อน ต้องเช็คสถานะนี้ทุกครั้งก่อนอ้างว่า "แคมเปญพร้อมยิงจริง" — ถ้ายังไม่มี payment method ให้แจ้ง user ให้ไปเพิ่มก่อน
+
+ก่อนใช้ MCP tool ใดๆ ที่กระทบ ad account ให้เรียก `ads_get_ad_accounts` เช็คสถานะล่าสุดก่อนเสมอ (payment method, account_status, is_ads_mcp_enabled) เพราะสถานะเปลี่ยนได้ตลอดเวลา
 
 ---
 
@@ -61,9 +65,9 @@
 
 - `/media [campaign_id]` — สร้าง media plan เต็มรูปแบบ
 - `/ad-variants [content-type]` — สร้าง 3-5 มุมครีเอทีฟอย่างเดียว
-- `/launch-campaign [campaign_id]` — **ยังใช้งานไม่ได้จริง (placeholder)** — จะแจ้ง user ว่าต้องสร้างเองใน Ads Manager ตาม media plan ที่ได้ พร้อมสรุป checklist ทีละขั้น
-- `/ad-performance [campaign_id]` — รับตัวเลขที่ user แปะมา (spend, impressions, clicks, conversions) แล้วคำนวณ CTR/CPC/ROAS เบื้องต้น
-- `/optimize [campaign_id]` — แนะนำ scale/pause จากข้อมูลที่ user ให้มา (ไม่ auto-execute)
+- `/launch-campaign [campaign_id]` — เรียก Meta MCP tool จริงเพื่อสร้าง campaign/ad set/ad ใน ad account ที่เชื่อมไว้ — **ก่อนสร้างจริงต้องเช็ค payment method ก่อนเสมอ** ถ้ายังไม่มีให้หยุดและแจ้ง user ไปเพิ่มที่ Facebook Ads Manager ก่อน อย่าพยายามสร้าง campaign ที่จะยิงงบจริงถ้ายังไม่มี payment method
+- `/ad-performance [campaign_id]` — ดึงข้อมูล performance สดจาก Meta MCP โดยตรง (ไม่ต้องรอ user แปะ CSV แล้ว แต่ยังรับ CSV ได้ถ้า user อยากส่งเอง) แล้วคำนวณ CTR/CPC/ROAS
+- `/optimize [campaign_id]` — แนะนำ scale/pause จากข้อมูลจริง — การ pause/scale ผ่าน MCP ต้องขอ confirm จาก user ก่อนทุกครั้ง (ไม่ auto-execute โดยไม่ถาม)
 
 ---
 
@@ -83,19 +87,19 @@
 
 ---
 
-## Meta MCP Integration (Future / TODO)
+## Meta MCP Integration (Live)
 
-เมื่อมี Meta MCP server เชื่อมต่อจริงในระบบ ให้อัปเดต skill นี้เพิ่มเติม:
+**Ad account ที่เชื่อมต่อ:** `2792479880798277` (currency: THB, status: ACTIVE, is_ads_mcp_enabled: true, is_queryable: true) — ตรวจสอบ `has_payment_method` ทุกครั้งก่อนสร้างแคมเปญจริงด้วย `ads_get_ad_accounts`
 
-**Permissions ที่ต้องขอ:**
-- `ads_management` — สร้าง campaign, ad set, ad
-- `ads_read` — ดึงข้อมูล performance
-- `pages_read_user_content` — เข้าถึง Facebook Page ที่เกี่ยวข้อง
+**สิ่งที่ทำได้ตอนนี้ผ่าน MCP tools:**
+- สร้าง/แก้ไข campaign, ad set, ad, creative (`ads_create_campaign`, `ads_create_ad_set`, `ads_create_ad`, `ads_create_creative`, `ads_update_entity`)
+- ดึงรายชื่อ ad account, page, custom audience (`ads_get_ad_accounts`, `ads_get_user_pages`, `ads_get_ad_account_custom_audiences`)
+- ดึงข้อมูล performance/insights จริง (`ads_insights_*`, `ads_account_get_activity_logs`)
+- จัดการ catalog, pixel, custom audience สำหรับ retargeting
 
-**Flow ที่จะเปลี่ยน (เมื่อพร้อม):**
-1. `/launch-campaign` จะเรียก MCP tool จริงเพื่อสร้าง campaign/audience/creative/budget แทนการให้ user ทำเอง
-2. `/ad-performance` จะดึงข้อมูลสดจาก MCP แทนรอ user แปะ CSV
-3. ตั้ง schedule ดึงข้อมูลทุก 6 ชั่วโมง (ต้องมี cron/automation รองรับ)
-4. `/optimize` จะสามารถเสนอ pause/scale พร้อม one-click execute ผ่าน MCP
+**ยังต้องระวัง:**
+- ห้าม auto-execute การใช้งบจริง (สร้าง campaign ที่ active + มี budget) โดยไม่ได้รับ confirm จาก user ก่อนทุกครั้ง — ตาม CLAUDE.md หลักการ "Always ask confirmation before running paid media"
+- ถ้า `has_payment_method: false` ให้หยุดที่ขั้นเตรียมแผน (draft) และแจ้ง user ไปเพิ่ม payment method ก่อน
+- ยังไม่มี automation ดึงข้อมูลทุก 6 ชั่วโมงอัตโนมัติ — การดึง performance ตอนนี้ทำเมื่อ user เรียก `/ad-performance` หรือ `/analyze` เท่านั้น (เป็น TODO ถ้าต้องการ cron จริง)
 
-**อย่าสมมติว่าขั้นตอนเหล่านี้ทำงานได้จนกว่าจะเห็น MCP tool จริงปรากฏในระบบ**
+**ขอบเขตตั้งใจ (ไม่ใช่ gap):** ระบบไม่ auto-publish organic post ลง TikTok/Instagram/Facebook Feed และจะไม่ทำ — เป็นการตัดสินใจของ user (2026-07-06) ว่า **AI คิด/ผลิตคอนเทนต์ให้ครบ (caption, script, รูป, วิดีโอ), user เป็นคนโพสต์เองเสมอ** สิ่งที่ Meta MCP ทำได้คือสร้าง paid ads หรือ boost โพสต์ organic ที่ user โพสต์ไปแล้ว (`ads_boost_ig_post`) เท่านั้น — ไม่ต้องเสนอ auto-posting API เพิ่มอีก

@@ -1,0 +1,24 @@
+{
+  "campaign_id": "อายิโนะโมะโต๊ะ - รสชาติที่แม่ครัวไทยไว้ใจ",
+  "weeks": [
+    {
+      "week": 1,
+      "theme": "ความไว้ใจข้ามรุ่น (Trust Across Generations)",
+      "days": [
+        { "day": "Monday", "platform": "TikTok", "caption": "แม่ใช้ อายิโนะโมะโต๊ะ มา 30 ปี วันนี้ลูกยังใช้ต่อ 🧡 #อายิโนะโมะโต๊ะ #ครัวไทย", "script": "Hook: โชว์ซองผงชูรสเก่าในครัวแม่ / Problem: ทำกับข้าวรสจืดยังไงก็ไม่อร่อยเหมือนแม่ทำ / Product: ใส่นิดเดียวรสกลมกล่อมขึ้นทันที / How-to: ใส่ในต้มจืด/ผัดผัก / CTA: ลองสูตรแม่ดูนะ กดลิงก์ในไบโอ", "production_brief": "แนวตั้ง 9:16, 15-20 วิ, โทนอบอุ่นเหลือง-ส้ม, ถ่ายในครัวจริง" },
+        { "day": "Tuesday", "platform": "Instagram", "caption": "3 เมนูที่ทำให้ครอบครัวกินอิ่มในงบ 100 บาท 🍲 #คุ้มค่าทุกมื้อ", "script": "Carousel 5 ภาพ: เมนู 3 อย่าง + ราคาต่อมื้อ + CTA แชร์ให้เพื่อน", "production_brief": "Carousel 1:1 สีสันสดใส ภาพอาหารจริง" },
+        { "day": "Wednesday", "platform": "Facebook", "caption": "ผงชูรสปลอดภัยไหม? มาดูข้อเท็จจริงที่ อย. รับรองกันค่ะ 👇", "script": "อธิบาย MSG ผ่านมาตรฐาน อย./FDA คลายกังวล ไม่ขายตรงๆ", "production_brief": "Infographic เรียบง่าย สีน้ำเงิน-ขาว" },
+        { "day": "Thursday", "platform": "TikTok", "caption": "ทำไมร้านข้าวแกงถึงอร่อยกว่าทำเองที่บ้าน? เฉลยแล้ว 😲", "script": "Hook คำถามยั่วอยากรู้ / Problem / Product: เชฟร้านข้าวแกงใช้ผงปรุงรสช่วย / How-to / CTA", "production_brief": "15 วิ ตัดเร็ว ใช้ trending sound" },
+        { "day": "Friday", "platform": "Instagram", "caption": "Weekend cooking 👩‍🍳 สูตรต้มยำกุ้งรสจัดจ้านสไตล์บ้านๆ", "script": "Reels สอนทำอาหาร step-by-step", "production_brief": "Reels 9:16, 30 วิ, ซับไทย" },
+        { "day": "Saturday", "platform": "Facebook", "caption": "ลูกค้าเก่าแก่เล่าให้ฟัง: 'ใช้อายิโนะโมะโต๊ะมาตั้งแต่รุ่นแม่' 💬", "script": "UGC-style testimonial (ต้องเป็นรีวิวจริงถ้าทำจริง ห้ามปลอมแปลง)", "production_brief": "ภาพนิ่ง + quote overlay" },
+        { "day": "Sunday", "platform": "TikTok", "caption": "สรุปสูตรทั้งอาทิตย์ เก็บไว้ทำตามได้เลย 📌", "script": "Recap เมนูทั้งสัปดาห์ CTA follow รอสัปดาห์หน้า", "production_brief": "Montage 20 วิ" }
+      ]
+    },
+    { "week": 2, "theme": "สูตรอาหารใช้จริงในครัวไทย (เมนูใหม่ทุกวัน)", "days": [] },
+    { "week": 3, "theme": "ความคุ้มค่าต่อมื้อ (เปรียบเทียบราคา)", "days": [] },
+    { "week": 4, "theme": "ความไว้ใจข้ามรุ่น — ปิดแคมเปญด้วย UGC/testimonial รวม", "days": [] }
+  ],
+  "status": "draft",
+  "approved_at": null,
+  "note": "Practice/dry-run — week 2-4 เป็นแนวทางย่อ ยังไม่ลงรายละเอียดรายวัน"
+}
