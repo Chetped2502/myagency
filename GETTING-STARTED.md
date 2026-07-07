@@ -67,13 +67,14 @@ MyAgency/ ให้คุณคนเดียวทำงานเสมือ�
 
 ## ⚙️ หมายเหตุสำคัญ: Meta MCP (Facebook Ads)
 
-ตอนนี้ระบบยังไม่ได้เชื่อมต่อ Meta MCP (Facebook Ads API) จริง — แผนก Media & Publishing ทำงานแบบ **Manual Mode**:
+✅ Meta MCP (Facebook Ads API) เชื่อมต่อแล้ว — แผนก Media & Publishing ทำงานแบบ **Live Mode**:
 
-- Claude สร้าง media plan + ad variants ให้ครบ พร้อม copy ไปตั้งเอง
-- คุณต้องเข้า Facebook Ads Manager แล้วสร้างแคมเปญ/ad set/ad ด้วยตัวเอง ตามแผนที่ได้
-- เก็บตัวเลข performance (spend, impressions, clicks, conversions) แล้วแปะให้ Claude ผ่าน `/ad-performance` หรือ `/analyze`
+- Claude สร้าง media plan + ad variants ให้ครบ แล้วสามารถสร้าง campaign/ad set/ad ผ่าน Meta MCP ได้โดยตรงด้วย `/launch-campaign`
+- Claude ดึงข้อมูล performance สดจาก Meta MCP ให้ผ่าน `/ad-performance` หรือ `/analyze` (ไม่ต้องแปะ CSV เองแล้ว แต่ยังส่งเองได้ถ้าต้องการ)
+- ⚠️ ad account ที่เชื่อมยัง**ไม่มี payment method** ผูกไว้ — ต้องไปเพิ่มใน Facebook Ads Manager ก่อนถึงจะยิงงบจริงได้ Claude จะเช็คสถานะนี้ก่อนสร้างแคมเปญจริงทุกครั้ง
+- การใช้งบจริง (สร้าง/เปิด campaign ที่มี budget) ต้องได้รับการยืนยันจากคุณก่อนเสมอ
 
-เมื่อมี Meta MCP ต่อเข้าระบบจริงในอนาคต ขั้นตอนข้างต้นจะเปลี่ยนเป็นอัตโนมัติ (ดู "Meta MCP Integration (Future/TODO)" ท้ายไฟล์ [.claude/skills/media.md](.claude/skills/media.md))
+ดูรายละเอียด tool และข้อจำกัดที่ [.claude/skills/media.md](.claude/skills/media.md)
 
 ### ตั้งค่าอื่นๆ
 
